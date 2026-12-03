@@ -1,24 +1,8 @@
 {
- "generated": "2026-12-02T01:10:05Z",
- "through": "2026-12-01",
+ "generated": "2026-12-03T06:14:51Z",
+ "through": "2026-12-02",
  "days": 10,
  "qualifying": [
-  {
-   "filing_url": "https://www.sec.gov/Archives/edgar/data/12927/000122520826009059/doc4.xml",
-   "filed_at": "2026-11-18T23:59:59Z",
-   "ticker": "BA",
-   "insider_name": "JOHRI AKHIL",
-   "insider_role": "Other",
-   "is_ceo_cfo": false,
-   "transaction_code": "P",
-   "shares": 3000.0,
-   "price": 166.689,
-   "dollar_value": 500067.0,
-   "rule_10b5_1": false,
-   "transaction_date": "2026-11-17",
-   "cluster_id": null,
-   "cluster_size": 1
-  },
   {
    "filing_url": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526468660/ownership.xml",
    "filed_at": "2026-11-19T23:59:59Z",
